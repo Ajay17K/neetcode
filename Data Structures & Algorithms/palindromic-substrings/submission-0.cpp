@@ -13,6 +13,7 @@ public:
         }
         return true;
     }
+    //TLE O(N^3)
     int countSubstrings(string s) {
         vector<string>str;
         for(int i=1;i<=s.size();i++){

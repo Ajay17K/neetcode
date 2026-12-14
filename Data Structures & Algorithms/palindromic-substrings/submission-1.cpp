@@ -9,6 +9,7 @@ public:
         }
         return ispalindrone(s,i+1,j-1);
     }
+    //TLE O(N^3)
     int countSubstrings(string s) {
         int n=s.size();
         int count=0;
